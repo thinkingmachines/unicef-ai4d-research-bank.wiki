@@ -1,6 +1,6 @@
 # Use Case Acceptance Criteria (Back End)
 
-* Catalog Item Validation [backlog item #123](https://github.com/thinkingmachines/unicef-ai4d-research-bank/issues/123)
+## Catalog Item Validation [backlog item #123](https://github.com/thinkingmachines/unicef-ai4d-research-bank/issues/123)
    - schema validation 
         - required fields 
             - fields: should have name,description,card-type,organization,date-added,links
@@ -30,7 +30,7 @@
            - geojson validations
 
        
-* Catalog Item Processing/Generation [see backlog item #124](https://github.com/thinkingmachines/unicef-ai4d-research-bank/issues/124)
+## Catalog Item Processing/Generation [see backlog item #124](https://github.com/thinkingmachines/unicef-ai4d-research-bank/issues/124)
         
    - url conversions
        - github 
