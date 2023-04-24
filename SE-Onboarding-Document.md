@@ -20,7 +20,7 @@ As detailed in the [README](https://github.com/thinkingmachines/unicef-ai4d-rese
 - Dayjs (date utility library)
 - Ant Design Icons
 
-Every PR merged to `main` gets deployed to Github Pages.
+Every PR merged to `main` gets deployed to Github Pages. Also note that Ant Design and Tailwind styles sometimes clash. Check if this can be resolved by updating the [theme](https://ant.design/theme-editor). If not, feel free to add custom CSS in `index.css`.
 
 ## Flow
 
