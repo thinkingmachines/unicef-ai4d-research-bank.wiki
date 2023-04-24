@@ -4,12 +4,12 @@ This document provides an overview of how the website was built and documents th
 
 ## Table of Contents
 
-1. Tech Stack
-2. User Flow
-3. Types
-4. Pages
-5. Contexts
-6. Filtering & Searching
+1. [Tech Stack](https://github.com/thinkingmachines/unicef-ai4d-research-bank/wiki/SE-Onboarding-Document#tech-stack)
+2. [User Flow](https://github.com/thinkingmachines/unicef-ai4d-research-bank/wiki/SE-Onboarding-Document#flow)
+3. [Types](https://github.com/thinkingmachines/unicef-ai4d-research-bank/wiki/SE-Onboarding-Document#types)
+4. [Pages](https://github.com/thinkingmachines/unicef-ai4d-research-bank/wiki/SE-Onboarding-Document#pages)
+5. [Contexts](https://github.com/thinkingmachines/unicef-ai4d-research-bank/wiki/SE-Onboarding-Document#contexts)
+6. [Filtering & Searching](https://github.com/thinkingmachines/unicef-ai4d-research-bank/wiki/SE-Onboarding-Document#filtering-and-searching)
 
 ## Tech Stack
 
@@ -70,3 +70,5 @@ The flow for filtering catalogue items is:
 3. **Filter the original catalogue items with the final list of catalogue item IDs**
 
 These steps are detailed inside the `filterCatalogueItems` method in [`FilterContext.tsx`](https://github.com/thinkingmachines/unicef-ai4d-research-bank/blob/main/src/context/FilterContext.tsx).
+
+For more info on how this was conceptualized, see this [thread](https://thinkdatasci.slack.com/archives/C04A35KPX41/p1679279330638639?thread_ts=1679033673.666449&cid=C04A35KPX41).
