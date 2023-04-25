@@ -67,7 +67,7 @@ Because the catalogue items and filter options are generated on initial load, th
 - `FilterContext`
 - `SearchContext`
 
-The `CatalogueItemContext` contains the method to fetch the **original** list of catalogue items. It also holds the `filteredCatalogueItems` which is being set during filtering.
+The `CatalogueItemContext` contains the method to fetch the **original** list of catalogue items. It also holds the `filteredCatalogueItems` which is being set during filtering, and the `featuredItems`. The catalogue items are based on `catalog.json` while the featured items are based on `featured.json`. Both are under the `public/api/data` directory. The methods for fetching the data are in `api/index.ts`.
 
 The `FilterContext` contains all states and methods related to filtering. Generating the filter options on first load is also done in the provider. Note that the `searchValue` is included in the filters object since it's used together with the other filters to update search results.
 
@@ -82,6 +82,6 @@ The flow for filtering catalogue items is:
 2. **Get intersection of catalogue item IDs against filters that are not empty** - to consolidate all filters, the **common catalogue item IDs** that exist on all filters are taken. Empty filters are excluded because it is assumed that all options are accounted for.
 3. **Filter the original catalogue items with the final list of catalogue item IDs**
 
-These steps are detailed inside the `filterCatalogueItems` method in [`FilterContext.tsx`](https://github.com/thinkingmachines/unicef-ai4d-research-bank/blob/main/src/context/FilterContext.tsx).
+These steps are detailed inside the `filterCatalogueItems` method in [`FilterContext.tsx`](https://github.com/thinkingmachines/unicef-ai4d-research-bank/blob/main/src/context/FilterContext.tsx). See `utils/Filters.util.ts` for the more granular methods on filtering.
 
 For more info on how this was conceptualized, see this [thread](https://thinkdatasci.slack.com/archives/C04A35KPX41/p1679279330638639?thread_ts=1679033673.666449&cid=C04A35KPX41).
