@@ -22,7 +22,7 @@ Here are some links to get you started:
 - [Github Wiki](https://github.com/thinkingmachines/unicef-ai4d-research-bank/wiki)
 - [Research Bank](https://thinkingmachines.github.io/unicef-ai4d-research-bank/)
 
-For Figma mockups, please reach out to Sam.
+Please refer to the Github issues to view the acceptance criteria for each feature. For Figma mockups, please reach out to Sam. 
 
 ## Tech Stack
 
