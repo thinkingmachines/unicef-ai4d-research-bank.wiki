@@ -4,7 +4,7 @@ This document provides an overview of how the website was built and documents th
 
 ## Table of Contents
 
-1. [Setting up]()
+1. [Setting up](https://github.com/thinkingmachines/unicef-ai4d-research-bank/wiki)
 2. [Tech Stack](https://github.com/thinkingmachines/unicef-ai4d-research-bank/wiki/SE-Onboarding-Document#tech-stack)
 3. [User Flow](https://github.com/thinkingmachines/unicef-ai4d-research-bank/wiki/SE-Onboarding-Document#flow)
 4. [Types](https://github.com/thinkingmachines/unicef-ai4d-research-bank/wiki/SE-Onboarding-Document#types)
