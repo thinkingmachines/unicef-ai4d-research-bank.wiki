@@ -4,12 +4,25 @@ This document provides an overview of how the website was built and documents th
 
 ## Table of Contents
 
-1. [Tech Stack](https://github.com/thinkingmachines/unicef-ai4d-research-bank/wiki/SE-Onboarding-Document#tech-stack)
-2. [User Flow](https://github.com/thinkingmachines/unicef-ai4d-research-bank/wiki/SE-Onboarding-Document#flow)
-3. [Types](https://github.com/thinkingmachines/unicef-ai4d-research-bank/wiki/SE-Onboarding-Document#types)
-4. [Pages](https://github.com/thinkingmachines/unicef-ai4d-research-bank/wiki/SE-Onboarding-Document#pages)
-5. [Contexts](https://github.com/thinkingmachines/unicef-ai4d-research-bank/wiki/SE-Onboarding-Document#contexts)
-6. [Filtering & Searching](https://github.com/thinkingmachines/unicef-ai4d-research-bank/wiki/SE-Onboarding-Document#filtering-and-searching)
+1. [Setting up]()
+2. [Tech Stack](https://github.com/thinkingmachines/unicef-ai4d-research-bank/wiki/SE-Onboarding-Document#tech-stack)
+3. [User Flow](https://github.com/thinkingmachines/unicef-ai4d-research-bank/wiki/SE-Onboarding-Document#flow)
+4. [Types](https://github.com/thinkingmachines/unicef-ai4d-research-bank/wiki/SE-Onboarding-Document#types)
+5. [Pages](https://github.com/thinkingmachines/unicef-ai4d-research-bank/wiki/SE-Onboarding-Document#pages)
+6. [Contexts](https://github.com/thinkingmachines/unicef-ai4d-research-bank/wiki/SE-Onboarding-Document#contexts)
+7. [Filtering & Searching](https://github.com/thinkingmachines/unicef-ai4d-research-bank/wiki/SE-Onboarding-Document#filtering-and-searching)
+
+## Setting up
+
+Here are some links to get you started:
+- [Repo](https://github.com/thinkingmachines/unicef-ai4d-research-bank)
+- [Setup docs](https://github.com/thinkingmachines/unicef-ai4d-research-bank/blob/main/SETUP.md)
+- [Github Discussions](https://github.com/thinkingmachines/unicef-ai4d-research-bank/discussions)
+- [Project Planner](https://github.com/orgs/thinkingmachines/projects/24/views/1)
+- [Github Wiki](https://github.com/thinkingmachines/unicef-ai4d-research-bank/wiki)
+- [Research Bank](https://thinkingmachines.github.io/unicef-ai4d-research-bank/)
+
+For Figma mockups, please reach out to Sam.
 
 ## Tech Stack
 
