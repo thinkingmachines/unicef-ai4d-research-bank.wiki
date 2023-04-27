@@ -20,6 +20,7 @@ Expected output:
 The user should see the ff elements in the landing page:
 - header
 - hero
+- featured items
 - browse by tags
 - browse by country/region
 ```
