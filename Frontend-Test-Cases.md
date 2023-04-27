@@ -102,7 +102,7 @@ Steps:
 ```
 ```
 Expected behavior:
-In the catalogue page, the # of results available should be equal to the total number of catalogue items.
+In the catalogue page, the # of results available should be equal to the total number of catalogue items (4).
 ```
 #### Test 3: Clicking on a search result should redirect the user to the selected catalogue item page.
 ```
