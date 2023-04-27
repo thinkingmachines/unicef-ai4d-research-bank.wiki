@@ -28,7 +28,7 @@ The user should see the ff elements in the landing page:
 #### Test 2: Auto-populate filter
 ```
 Steps:
-1. Go to the landing page
+1. Visit the link
 2. Click on a tag
 3. Verify if the tag is auto-populated in the filters
 ```
@@ -39,10 +39,11 @@ The tag should be auto-populate in the filters and the search results should be 
 #### Test 3: Clicking on the tag in the landing page should reset the filters
 ```
 Steps:
-1. Go to the catalogue page
-2. Select any filters
-3. Go to the landing page
-4. Click on the tag
+1. Visit the link
+2. Go to the catalogue page
+3. Select any filters
+4. Go to the landing page
+5. Click on the tag
 ```
 ```
 Expected output:
@@ -51,7 +52,7 @@ Once redirected to the catalogue page, all the other filters should be reset and
 #### Test 4: Auto-populate search term
 ```
 Steps:
-1. Go to the landing page
+1. Visit the link
 2. Type the search term "pov" on the search box
 3. Click on the search icon
 ```
@@ -62,10 +63,12 @@ Once redirected to the catalogue page, the search bar should be auto-populated w
 #### Test 5: Searching from the landing page should reset the filters
 ```
 Steps:
-1. Go to the catalogue page
-2. Select any filters
-3. Type the search term "pov" on the search box
-4. Click on the search icon
+1. Visit the link
+2. Go to the catalogue page
+3. Select any filters
+4. Go back to the landing page
+5. Type the search term "pov" on the search box
+6. Click on the search icon
 ```
 ```
 Expected output:
