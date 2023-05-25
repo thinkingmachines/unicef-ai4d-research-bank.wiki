@@ -319,7 +319,6 @@ Expected behavior:
 Once redirected to its catalogue item page, the user should see the ff elements:
 - organization
 - name of the dataset/model
-- country/region, year/period (if applicable) in the header
 - tabs for "Overview", "Data", and "Related Links"
 - country/region, year/period, data created, date updated (all if applicable), and organization in the rightmost section
 - list of tags
