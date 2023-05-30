@@ -303,6 +303,24 @@ The user should be navigated to the catalogue item page with the same id as the 
 ```
 ***
 
+### 6. Contribution page
+
+#### Test 1: Footer links should render in all pages and should lead to contribution page
+```
+Steps:
+1. Visit homepage
+2. Click on the catalogue button in the header
+2. Click on the first result in the catalogue page
+3. Click on the anchor link in the footer
+```
+```
+Expected behavior:
+- Assert that the footer renders on all the visited pages
+- Assert that the anchor link in the footer redirects to the contribution page
+- Assert that the contribution page renders
+- Assert that the markdown file being imported by the contribution page is working
+```
+
 ## [US #2](https://github.com/thinkingmachines/unicef-ai4d-research-bank/issues/2): As a programme specialist / data scientist, I want to know that I can trust this data #2
 
 ### 1. Catalogue item page
