@@ -275,7 +275,7 @@ Steps:
 Expected behavior:
 There should be 2 entries in the search results, both with the year 2016.
 ```
-***
+
 
 #### Test 9: Model/Dataset Filter
 ```
@@ -297,7 +297,7 @@ Steps:
 4. Assert that the options are now displayed in ascending year order
 5. Repeat for the remaining filter options (year descending, name ascending, name descending)
 ```
-
+***
 ### 5. Featured Dataset
 
 #### Test 1: At most 3 featured datasets only
