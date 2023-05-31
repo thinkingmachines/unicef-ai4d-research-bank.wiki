@@ -115,6 +115,18 @@ Steps:
 Expected behavior:
 The user should be navigated to the catalogue item page with the same id as the search result they selected
 ```
+#### Test 4: Pagination
+```
+Steps:
+1. Visit /catalogue page
+2. Assert that the pagination component renders
+3. Assert that the correct number of pages are displayed (currently: 2)
+4. Assert that the `total page items` log is displayed (currently: 6)
+5. Click on page 2
+6. Assert that the correct number of items is displayed (currently: 1)
+7. Click on page 1 and assert that the correct number of items are displayed
+8. Repeat steps 5-7 but with the arrow buttons instead
+```
 ***
 
 ### 3. Searchbox
@@ -264,6 +276,27 @@ Expected behavior:
 There should be 2 entries in the search results, both with the year 2016.
 ```
 ***
+
+#### Test 9: Model/Dataset Filter
+```
+Steps: 
+1. Visit /catalogue page
+2. Assert that the length of "All" radio filter is ticked by default
+3. Assert that the correct number of all results are displayed (currently: 6)
+4. Click on the "Models" radio filter
+5. Assert that the number of results available changed (currently: 5)
+6. Click on the "Datasets" radio filter
+7. Assert that the number of results changed (currently: 1)
+```
+#### Test 10: Dropdown filter
+```
+Steps: 
+1. Visit /catalogue page
+2. Assert that "none" option is ticked by default
+3. Click on the filter and tick year ascending
+4. Assert that the options are now displayed in ascending year order
+5. Repeat for the remaining filter options (year descending, name ascending, name descending)
+```
 
 ### 5. Featured Dataset
 
