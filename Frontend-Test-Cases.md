@@ -281,7 +281,7 @@ There should be 2 entries in the search results, both with the year 2016.
 ```
 Steps: 
 1. Visit /catalogue page
-2. Assert that the length of "All" radio filter is ticked by default
+2. Assert that the of "All" radio filter is ticked by default
 3. Assert that the correct number of all results are displayed (currently: 6)
 4. Click on the "Models" radio filter
 5. Assert that the number of results available changed (currently: 5)
@@ -292,7 +292,7 @@ Steps:
 ```
 Steps: 
 1. Visit /catalogue page
-2. Assert that "none" option is ticked by default
+2. Assert that the "None" option is ticked by default
 3. Click on the filter and tick year ascending
 4. Assert that the options are now displayed in ascending year order
 5. Repeat for the remaining filter options (year descending, name ascending, name descending)
