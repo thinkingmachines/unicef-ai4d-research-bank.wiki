@@ -43,6 +43,63 @@ In the website, the catalogue items are fetched from the `catalog.json` (which c
 
 When users want to explore the website, they can search or filter through the results and view the resulting metadata of their selected entry.
 
+## General Styling
+
+### Antd Components
+Most of the complex components in this project are built around `antd` components like this [button component](https://ant.design/components/button). All antd components subscribe to a preset color theme out of the box but this can be modified by passing a `theme` object as an attribute to the `ConfigProvider`.
+
+More info in what tokens can be used to further customize the theme can be found [here](https://ant.design/docs/react/customize-theme)
+
+
+```
+// App.tsx
+
+const theme = {
+  //modify theme of all components
+  token: {
+    colorPrimary: '#24295c',
+	colorPrimaryBg: '#ddcccb',
+	colorLinkHover: '#24295c',
+	lineHeightLG: 1.39
+	},
+  // modify theme of a single component
+  components: {
+	Pagination: {
+  	  borderRadius: 0
+    }
+  }
+}
+
+export default function App(): ReactElement {
+  return(
+    <ConfigProvider theme={theme}>
+  )
+}
+
+
+```
+
+
+### Image Sources
+
+Image sources can come from one of two sources
+
+- `/public/assets`
+
+ Images here are typically generated based 
+ 
+- `/src/assets`
+
+Images in this folder are not dynamically generated. Some example images here include the unicef logo or the hero banner logo in the landing page, both of which are not generated from any of the catalog yaml files.
+
+
+
+```
+import CatalogueHeroImg from '../assets/catalogue-hero-bg.jpg'
+
+<img src={CatalogueHeroImg}/>
+```
+
 ## Types
 
 The discussion for the types started in this [thread](https://github.com/thinkingmachines/unicef-ai4d-research-bank/discussions/45). Feel free to discuss items related to the types and schema here.
@@ -59,6 +116,7 @@ There are three main pages on the website:
 - Landing page
 - Catalogue page (`/catalogue`)
 - Catalogue item page (`/catalogue/<catalogue-item-id>`)
+- Contribution page (`/contribute`)
 
 ## Contexts
 
@@ -85,3 +143,6 @@ The flow for filtering catalogue items is:
 These steps are detailed inside the `filterCatalogueItems` method in [`FilterContext.tsx`](https://github.com/thinkingmachines/unicef-ai4d-research-bank/blob/main/src/context/FilterContext.tsx). See `utils/Filters.util.ts` for the more granular methods on filtering.
 
 For more info on how this was conceptualized, see this [thread](https://thinkdatasci.slack.com/archives/C04A35KPX41/p1679279330638639?thread_ts=1679033673.666449&cid=C04A35KPX41).
+
+
+## Adding Tests
