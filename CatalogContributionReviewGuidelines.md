@@ -24,7 +24,9 @@ are not revalidated in order to speed up processing time)
 
 ## Processing
 
-Once the catalog items have been validated, some of the processing for the datasets include fetching the first few lines from the datasets themselves in order to provide a preview. For the first available geojson dataset (assuming the file is less 150MB), a image is generated using the geojson file which provides map preview of the datasets geographical coverage. The processing can fail if the geojso dataset provided are not valid.
+Once the catalog items have been validated, some of the processing for the datasets include fetching the first few lines from the datasets themselves in order to provide a preview. 
+
+For the first available geojson dataset (assuming the file is less 150MB), a image is generated using the geojson file which provides map preview of the datasets geographical coverage. The processing can fail if the geojson dataset provided are not valid.
 
 ## Checking the Organization 
 
